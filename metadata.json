@@ -1,0 +1,8 @@
+{
+  "name": "厦门市技能人才评价管理平台",
+  "description": "厦门市技能人才评价管理平台原型，涵盖题库管理、考务安排、实时评分、过程监控及成绩管理等核心功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
